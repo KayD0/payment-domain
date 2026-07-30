@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="Electron" agent="Codex" version="26.0.16">
+  <diagram id="bank-transfer-overview" name="銀行振込の全体フロー">
+    <mxGraphModel fold="1" pageWidth="2220" dx="1700" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="2050" dy="1900" gridSize="10" pageScale="1" adaptiveColors="auto" page="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1f2937;" id="title" value="銀行振込：振込先案内から振込指図、銀行間処理、着金、入金消込まで">
+          <mxGeometry y="10" width="2120" as="geometry" height="40" x="0" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#4b5563;" id="subtitle" value="青線：要求・取引データ　　緑線：資金・精算　　赤線：否認・失敗">
+          <mxGeometry y="50" width="1000" as="geometry" height="30" x="0" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#f5f5f5;strokeColor=#9ca3af;fontStyle=1;fontSize=14;html=1;" id="lane-0" value="振込依頼人">
+          <mxGeometry y="90" width="420" as="geometry" height="1750" x="0" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#e8f4f8;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;html=1;" id="lane-1" value="請求事業者・受取人">
+          <mxGeometry y="90" width="420" as="geometry" height="1750" x="420" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#fff0e6;strokeColor=#d79b00;fontStyle=1;fontSize=14;html=1;" id="lane-2" value="PSP・照合サービス">
+          <mxGeometry y="90" width="420" as="geometry" height="1750" x="840" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#e8f5e9;strokeColor=#82b366;fontStyle=1;fontSize=14;html=1;" id="lane-3" value="仕向銀行">
+          <mxGeometry y="90" width="420" as="geometry" height="1750" x="1260" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#fff9e6;strokeColor=#d6b656;fontStyle=1;fontSize=14;html=1;" id="lane-4" value="銀行間ネットワーク・被仕向銀行">
+          <mxGeometry y="90" width="420" as="geometry" height="1750" x="1680" />
+        </mxCell>
+        <mxCell vertex="1" parent="lane-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="invoice" value="1. 請求確定・振込先を案内">
+          <mxGeometry y="100" width="150" as="geometry" height="60" x="135" />
+        </mxCell>
+        <mxCell vertex="1" parent="lane-0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="instruction" value="2. 振込指図を依頼">
+          <mxGeometry y="250" width="150" as="geometry" height="60" x="135" />
+        </mxCell>
+        <mxCell vertex="1" parent="lane-3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="debit" value="3. 口座確認・資金を引落">
+          <mxGeometry y="400" width="150" as="geometry" height="60" x="135" />
+        </mxCell>
+        <mxCell vertex="1" parent="lane-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="transfer" value="4. 振込電文交換・銀行間清算">
+          <mxGeometry y="550" width="150" as="geometry" height="60" x="135" />
+        </mxCell>
+        <mxCell vertex="1" parent="lane-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" id="credit" value="5. 受取人口座へ入金">
+          <mxGeometry y="700" width="150" as="geometry" height="60" x="135" />
+        </mxCell>
+        <mxCell vertex="1" parent="lane-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="notice" value="6. 入金情報を取得">
+          <mxGeometry y="850" width="150" as="geometry" height="60" x="135" />
+        </mxCell>
+        <mxCell vertex="1" parent="lane-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="match" value="7. 請求と入金を照合">
+          <mxGeometry y="1000" width="150" as="geometry" height="60" x="135" />
+        </mxCell>
+        <mxCell vertex="1" parent="lane-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" id="paid" value="8. 入金消込・着金確認">
+          <mxGeometry y="1150" width="150" as="geometry" height="60" x="135" />
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="invoice" target="instruction" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" edge="1" parent="1" source="instruction" target="debit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" edge="1" parent="1" source="debit" target="transfer" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2e7d32;strokeWidth=3;fontSize=11;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" edge="1" parent="1" source="transfer" target="credit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2e7d32;strokeWidth=3;fontSize=11;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" edge="1" parent="1" source="credit" target="notice" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" edge="1" parent="1" source="notice" target="match" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" edge="1" parent="1" source="match" target="paid" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;align=left;" id="note" value="仮想口座や振込依頼人名を使う場合でも、銀行の入金と請求の消込は別処理として管理する。">
+          <mxGeometry y="1870" width="900" as="geometry" height="70" x="0" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

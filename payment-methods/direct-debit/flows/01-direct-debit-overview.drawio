@@ -1,0 +1,148 @@
+<mxfile host="65bd71144e">
+    <diagram id="direct-debit-overview" name="口座振替の全体フロー">
+        <mxGraphModel dx="2052" dy="1128" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="2700" math="0" shadow="0" adaptiveColors="auto">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="口座振替：申込み・口座登録から引き落とし・消込・精算まで" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1f2937;" parent="1" vertex="1">
+                    <mxGeometry y="10" width="1300" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="subtitle" value="青線：申込・請求・結果データ　　緑線：収納資金・精算　　赤線：振替不能時の処理" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#4b5563;" parent="1" vertex="1">
+                    <mxGeometry y="50" width="1200" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-payer" value="口座名義人・支払人" style="swimlane;horizontal=1;startSize=50;fillColor=#f5f5f5;strokeColor=#9ca3af;fontStyle=1;fontSize=14;html=1;" parent="1" vertex="1">
+                    <mxGeometry y="90" width="420" height="1270" as="geometry"/>
+                </mxCell>
+                <mxCell id="payer-apply" value="1. 口座振替を&#xa;申し込み・承認" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" parent="lane-payer" vertex="1">
+                    <mxGeometry x="140" y="100" width="140" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="payer-auth" value="4. 金融機関で&#xa;本人認証・承認" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" parent="lane-payer" vertex="1">
+                    <mxGeometry x="140" y="280" width="140" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-merchant" value="請求事業者・加盟店" style="swimlane;horizontal=1;startSize=50;fillColor=#e8f4f8;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="90" width="420" height="1270" as="geometry"/>
+                </mxCell>
+                <mxCell id="merchant-accept" value="2. 申込受付&#xa;顧客・契約と紐付け" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" parent="lane-merchant" vertex="1">
+                    <mxGeometry x="135" y="100" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="merchant-enable" value="6. 登録成功後&#xa;支払方法を有効化" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" parent="lane-merchant" vertex="1">
+                    <mxGeometry x="135" y="390" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="merchant-bill" value="7. 請求金額・&#xa;振替日を確定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" parent="lane-merchant" vertex="1">
+                    <mxGeometry x="140" y="510" width="140" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="merchant-paid" value="13a. 入金消込&#xa;請求を入金済みに更新" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="lane-merchant" vertex="1">
+                    <mxGeometry x="35" y="950" width="160" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="merchant-unpaid" value="13b. 未収管理&#xa;再振替・別手段を案内" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" parent="lane-merchant" vertex="1">
+                    <mxGeometry x="225" y="950" width="160" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-psp" value="決済代行業者（PSP）・収納代行会社" style="swimlane;horizontal=1;startSize=50;fillColor=#fff0e6;strokeColor=#d79b00;fontStyle=1;fontSize=14;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="840" y="90" width="420" height="1270" as="geometry"/>
+                </mxCell>
+                <mxCell id="psp-register" value="3. 口座登録依頼を&#xa;検証・中継" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" parent="lane-psp" vertex="1">
+                    <mxGeometry x="140" y="190" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="psp-register-result" value="5. 口座登録結果を&#xa;受領・返却" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" parent="lane-psp" vertex="1">
+                    <mxGeometry x="140" y="390" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="psp-claim" value="8. 請求データを&#xa;検証・受付" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" parent="lane-psp" vertex="1">
+                    <mxGeometry x="140" y="510" width="140" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="psp-result" value="12. 振替結果を&#xa;回収・返却" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" parent="lane-psp" vertex="1">
+                    <mxGeometry x="135" y="830" width="150" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="psp-settle" value="資金を集約し&#xa;手数料反映・精算" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="lane-psp" vertex="1">
+                    <mxGeometry x="135" y="1030" width="150" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="merchant-payout" value="14. 精算明細確認&#xa;加盟店入金を照合" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="lane-psp" vertex="1">
+                    <mxGeometry x="-285" y="1140" width="150" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="e18" value="加盟店精算" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2e7d32;strokeWidth=3;fontSize=11;" parent="lane-psp" source="psp-settle" target="merchant-payout" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-bank" value="支払金融機関" style="swimlane;horizontal=1;startSize=50;fillColor=#e8f5e9;strokeColor=#82b366;fontStyle=1;fontSize=14;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1260" y="90" width="420" height="1270" as="geometry"/>
+                </mxCell>
+                <mxCell id="bank-register" value="口座振替契約を&#xa;確認・登録" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="lane-bank" vertex="1">
+                    <mxGeometry x="140" y="280" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="bank-receive" value="9. 請求データを&#xa;受け付ける" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="lane-bank" vertex="1">
+                    <mxGeometry x="140" y="510" width="140" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="bank-decision" value="10. 振替日に&#xa;引落可能か？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" parent="lane-bank" vertex="1">
+                    <mxGeometry x="140" y="630" width="140" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="bank-success" value="11a. 引落成功&#xa;収納資金を確保" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="lane-bank" vertex="1">
+                    <mxGeometry x="35" y="750" width="150" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="bank-failure" value="11b. 振替不能&#xa;理由コードを記録" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" parent="lane-bank" vertex="1">
+                    <mxGeometry x="220" y="830" width="150" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;" parent="lane-bank" source="bank-receive" target="bank-decision" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e11" value="可能" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2e7d32;strokeWidth=2;fontSize=11;" parent="lane-bank" source="bank-decision" target="bank-success" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e12" value="不能" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#c62828;strokeWidth=2;fontSize=11;" parent="lane-bank" source="bank-decision" target="bank-failure" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="note" value="重要：請求受付と入金完了は別状態。振替結果が返るまで成功・失敗を確定しない。" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;align=left;" parent="1" vertex="1">
+                    <mxGeometry y="1400" width="720" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;" parent="1" source="payer-apply" target="merchant-accept" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;" parent="1" source="merchant-accept" target="psp-register" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" value="認証画面へ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="psp-register" target="payer-auth" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" value="承認" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="payer-auth" target="bank-register" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" value="登録結果" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="bank-register" target="psp-register-result" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1470" y="510"/>
+                            <mxPoint x="1050" y="510"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;" parent="1" source="psp-register-result" target="merchant-enable" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;" parent="1" source="merchant-enable" target="merchant-bill" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" value="請求データ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="merchant-bill" target="psp-claim" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" value="送信" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="psp-claim" target="bank-receive" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e13" value="成功結果" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="bank-success" target="psp-result" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e14" value="失敗結果" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#c62828;strokeWidth=2;fontSize=11;" parent="1" source="bank-failure" target="psp-result" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e15" value="成功" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="psp-result" target="merchant-paid" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e16" value="失敗" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#c62828;strokeWidth=2;fontSize=11;" parent="1" source="psp-result" target="merchant-unpaid" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e17" value="収納資金" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2e7d32;strokeWidth=3;fontSize=11;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="bank-success" target="psp-settle" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1370" y="1148"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
