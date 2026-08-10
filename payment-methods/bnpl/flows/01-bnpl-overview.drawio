@@ -1,104 +1,108 @@
-<?xml version="1.0" encoding="utf-8"?>
-<mxfile host="Electron" agent="Codex" version="26.0.16">
-  <diagram id="bnpl-overview" name="後払い・BNPLの全体フロー">
-    <mxGraphModel fold="1" pageWidth="2220" dx="1700" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="2050" dy="1900" gridSize="10" pageScale="1" adaptiveColors="auto" page="1" arrows="1">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1f2937;" id="title" value="後払い・BNPL：購入申込、与信審査、商品提供、購入者請求、回収、加盟店立替払いまで">
-          <mxGeometry y="10" width="2120" as="geometry" height="40" x="0" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#4b5563;" id="subtitle" value="青線：要求・取引データ　　緑線：資金・精算　　赤線：否認・失敗">
-          <mxGeometry y="50" width="1000" as="geometry" height="30" x="0" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#f5f5f5;strokeColor=#9ca3af;fontStyle=1;fontSize=14;html=1;" id="lane-0" value="購入者">
-          <mxGeometry y="90" width="420" as="geometry" height="1750" x="0" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#e8f4f8;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;html=1;" id="lane-1" value="加盟店">
-          <mxGeometry y="90" width="420" as="geometry" height="1750" x="420" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#fff0e6;strokeColor=#d79b00;fontStyle=1;fontSize=14;html=1;" id="lane-2" value="決済代行業者（PSP）">
-          <mxGeometry y="90" width="420" as="geometry" height="1750" x="840" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#e8f5e9;strokeColor=#82b366;fontStyle=1;fontSize=14;html=1;" id="lane-3" value="BNPL・後払い事業者">
-          <mxGeometry y="90" width="420" as="geometry" height="1750" x="1260" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="swimlane;horizontal=1;startSize=50;fillColor=#fff9e6;strokeColor=#d6b656;fontStyle=1;fontSize=14;html=1;" id="lane-4" value="請求・収納事業者">
-          <mxGeometry y="90" width="420" as="geometry" height="1750" x="1680" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="buy" value="1. 後払いで購入">
-          <mxGeometry y="100" width="150" as="geometry" height="60" x="135" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="order" value="2. 注文受付">
-          <mxGeometry y="100" width="150" as="geometry" height="60" x="135" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="request" value="3. 与信要求を中継">
-          <mxGeometry y="250" width="150" as="geometry" height="60" x="135" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-3" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" id="judge" value="4. 与信審査・利用可否">
-          <mxGeometry y="400" width="150" as="geometry" height="80" x="135" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" id="approve" value="5a. 承認結果を受領">
-          <mxGeometry y="550" width="150" as="geometry" height="60" x="35" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" id="deny" value="5b. 注文を不成立にする">
-          <mxGeometry y="550" width="150" as="geometry" height="60" x="225" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="provide" value="6. 商品・サービスを提供">
-          <mxGeometry y="700" width="150" as="geometry" height="60" x="135" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="claim" value="7. 請求金額・期限を確定">
-          <mxGeometry y="850" width="150" as="geometry" height="60" x="135" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="bill" value="8. 購入者へ請求">
-          <mxGeometry y="1000" width="150" as="geometry" height="60" x="135" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" id="pay" value="9. 代金を支払う">
-          <mxGeometry y="1150" width="150" as="geometry" height="60" x="135" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" id="collect" value="10. 入金確認・回収結果連携">
-          <mxGeometry y="1300" width="150" as="geometry" height="60" x="135" />
-        </mxCell>
-        <mxCell vertex="1" parent="lane-3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" id="settle" value="11. 加盟店へ立替払い・精算">
-          <mxGeometry y="1450" width="150" as="geometry" height="60" x="135" />
-        </mxCell>
-        <mxCell id="e1" value="" edge="1" parent="1" source="buy" target="order" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e2" value="" edge="1" parent="1" source="order" target="request" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e3" value="" edge="1" parent="1" source="request" target="judge" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e4" value="承認" edge="1" parent="1" source="judge" target="approve" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e5" value="否認" edge="1" parent="1" source="judge" target="deny" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#c62828;strokeWidth=2;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e6" value="" edge="1" parent="1" source="approve" target="provide" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e7" value="" edge="1" parent="1" source="provide" target="claim" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e8" value="" edge="1" parent="1" source="claim" target="bill" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e9" value="" edge="1" parent="1" source="bill" target="pay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e10" value="" edge="1" parent="1" source="pay" target="collect" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2e7d32;strokeWidth=3;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e11" value="" edge="1" parent="1" source="collect" target="settle" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2e7d32;strokeWidth=3;fontSize=11;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;align=left;" id="note" value="加盟店への立替時期と、未回収・貸倒れリスクの負担主体は契約によって異なる。">
-          <mxGeometry y="1870" width="900" as="geometry" height="70" x="0" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
+<mxfile host="65bd71144e">
+    <diagram id="bnpl-overview" name="後払い・BNPLの全体フロー">
+        <mxGraphModel dx="2956" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2220" pageHeight="2050" math="0" shadow="0" adaptiveColors="auto">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="後払い・BNPL：購入申込、与信審査、商品提供、購入者請求、回収、加盟店立替払いまで" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1f2937;" parent="1" vertex="1">
+                    <mxGeometry y="10" width="2120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="subtitle" value="青線：要求・取引データ　　緑線：資金・精算　　赤線：否認・失敗" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#4b5563;" parent="1" vertex="1">
+                    <mxGeometry y="50" width="1000" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-0" value="購入者" style="swimlane;horizontal=1;startSize=50;fillColor=#f5f5f5;strokeColor=#9ca3af;fontStyle=1;fontSize=14;html=1;" parent="1" vertex="1">
+                    <mxGeometry y="90" width="420" height="1750" as="geometry"/>
+                </mxCell>
+                <mxCell id="buy" value="1. 後払いで購入" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" parent="lane-0" vertex="1">
+                    <mxGeometry x="135" y="100" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="pay" value="9. 代金を支払う" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" parent="lane-0" vertex="1">
+                    <mxGeometry x="135" y="1150" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-1" value="加盟店" style="swimlane;horizontal=1;startSize=50;fillColor=#e8f4f8;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="90" width="420" height="1750" as="geometry"/>
+                </mxCell>
+                <mxCell id="order" value="2. 注文受付" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" parent="lane-1" vertex="1">
+                    <mxGeometry x="135" y="100" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="approve" value="5a. 承認結果を受領" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="lane-1" vertex="1">
+                    <mxGeometry x="35" y="550" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="deny" value="5b. 注文を不成立にする" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" parent="lane-1" vertex="1">
+                    <mxGeometry x="225" y="550" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="provide" value="6. 商品・サービスを提供" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" parent="lane-1" vertex="1">
+                    <mxGeometry x="135" y="700" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-2" value="決済代行業者（PSP）" style="swimlane;horizontal=1;startSize=50;fillColor=#fff0e6;strokeColor=#d79b00;fontStyle=1;fontSize=14;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="840" y="90" width="420" height="1750" as="geometry"/>
+                </mxCell>
+                <mxCell id="request" value="3. 与信要求を中継" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" parent="lane-2" vertex="1">
+                    <mxGeometry x="135" y="250" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-3" value="BNPL・後払い事業者" style="swimlane;horizontal=1;startSize=50;fillColor=#e8f5e9;strokeColor=#82b366;fontStyle=1;fontSize=14;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1260" y="90" width="420" height="1750" as="geometry"/>
+                </mxCell>
+                <mxCell id="judge" value="4. 与信審査・利用可否" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" parent="lane-3" vertex="1">
+                    <mxGeometry x="135" y="400" width="150" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="claim" value="7. 請求金額・期限を確定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" parent="lane-3" vertex="1">
+                    <mxGeometry x="135" y="850" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="settle" value="11. 加盟店へ立替払い・精算" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="lane-3" vertex="1">
+                    <mxGeometry x="135" y="1450" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane-4" value="請求・収納事業者" style="swimlane;horizontal=1;startSize=50;fillColor=#fff9e6;strokeColor=#d6b656;fontStyle=1;fontSize=14;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1680" y="90" width="420" height="1750" as="geometry"/>
+                </mxCell>
+                <mxCell id="bill" value="8. 購入者へ請求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6b7280;fontSize=13;" parent="lane-4" vertex="1">
+                    <mxGeometry x="135" y="1000" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="collect" value="10. 入金確認・回収結果連携" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="lane-4" vertex="1">
+                    <mxGeometry x="135" y="1300" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="buy" target="order" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="order" target="request" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="request" target="judge" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" value="承認" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="judge" target="approve" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" value="否認" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#c62828;strokeWidth=2;fontSize=11;" parent="1" source="judge" target="deny" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1470" y="600"/>
+                            <mxPoint x="720" y="600"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="approve" target="provide" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="provide" target="claim" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="claim" target="bill" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2563eb;strokeWidth=2;fontSize=11;" parent="1" source="bill" target="pay" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2e7d32;strokeWidth=3;fontSize=11;" parent="1" source="pay" target="collect" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#2e7d32;strokeWidth=3;fontSize=11;" parent="1" source="collect" target="settle" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="note" value="加盟店への立替時期と、未回収・貸倒れリスクの負担主体は契約によって異なる。" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;align=left;" parent="1" vertex="1">
+                    <mxGeometry y="1870" width="900" height="70" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
 </mxfile>
