@@ -1,0 +1,114 @@
+<mxfile host="65bd71144e">
+    <diagram id="sales-refunds-fees-netting" name="Page-1">
+        <mxGraphModel dx="1626" dy="418" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="1050" math="0" shadow="0" adaptiveColors="auto">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="lane0" value="取引データ" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#DBEAFE;swimlaneFillColor=#F8FAFC;strokeColor=#64748B;fontColor=#1E3A8A;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="110" width="240" height="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane1" value="PSP取引台帳" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#DBEAFE;swimlaneFillColor=#EFF6FF;strokeColor=#64748B;fontColor=#1E3A8A;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="110" width="240" height="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane2" value="手数料計算" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#EDE9FE;swimlaneFillColor=#F8FAFC;strokeColor=#64748B;fontColor=#5B21B6;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="580" y="110" width="240" height="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane3" value="PSP清算" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#DCFCE7;swimlaneFillColor=#EFF6FF;strokeColor=#64748B;fontColor=#166534;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="820" y="110" width="240" height="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane4" value="加盟店・加盟店銀行" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#FFEDD5;swimlaneFillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#9A3412;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="110" width="240" height="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="t8" value="8a. 加盟店入金額・明細を確定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#16A34A;strokeWidth=2;fontSize=11;" parent="lane4" vertex="1">
+                    <mxGeometry x="30" y="425" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="title" value="16. 売上・返金・手数料の相殺" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=24;fontStyle=1;fontColor=#111827;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="25" width="1320" height="45" as="geometry"/>
+                </mxCell>
+                <mxCell id="subtitle" value="締め期間内の黒伝・赤伝・チャージバックと各種手数料を集計し、加盟店への正味入金額を確定する" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="70" width="1320" height="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="t1" value="1. 売上（黒伝）を集計" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="130" y="195" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="t2" value="2. 取消・返金（赤伝）と&lt;br&gt;チャージバックを集計" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="130" y="315" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t3" value="3. 締め期間・加盟店・通貨別に&lt;br&gt;取引台帳へ集約" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="255" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t4" value="4. 決済手数料・返金手数料・&lt;br&gt;チャージバック手数料を計算" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAF5FF;strokeColor=#7C3AED;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="610" y="255" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t5" value="5. 振込手数料・税・調整額を計上" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAF5FF;strokeColor=#7C3AED;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="610" y="390" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t6" value="6. 正味清算額を計算&lt;br&gt;売上－返金－CB－手数料±調整" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#16A34A;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="390" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t7" value="7. 正味清算額が0以上か" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEFCE8;strokeColor=#EAB308;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="525" width="180" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="t9" value="8b. マイナス残高を繰越し&lt;br&gt;将来売上と相殺" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="610" y="650" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t10" value="9. 必要に応じ加盟店へ&lt;br&gt;資金補填を依頼" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="1090" y="755" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="note" value="売上と返金が異なる締め回に入る場合や、チャージバックが後日計上される場合がある。手数料の課税区分・返金可否も契約条件に従う。" style="shape=note;whiteSpace=wrap;html=1;fillColor=#FEFCE8;strokeColor=#EAB308;fontColor=#713F12;fontSize=12;align=left;spacing=8;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="855" width="1320" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend" value="&lt;b&gt;凡例&lt;/b&gt;　青：売上・台帳　赤：返金・差戻し・負残　紫：手数料　緑：清算計算・入金　橙：加盟店補填" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;align=left;spacingLeft=12;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="930" width="1320" height="45" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563EB;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="t1" target="t3" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="340" y="225"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="t2" target="t3" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="340" y="347"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#7C3AED;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="t3" target="t4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#7C3AED;strokeWidth=2;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="t4" target="t5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#16A34A;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="t5" target="t6" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#16A34A;strokeWidth=2;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="t6" target="t7" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" value="0以上" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#16A34A;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#FFFFFF;" parent="1" source="t7" target="t8" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1060" y="567"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e8" value="マイナス" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#DC2626;strokeWidth=2;dashed=1;endArrow=block;exitX=0;exitY=0.5;entryX=0.5;entryY=0;labelBackgroundColor=#FFFFFF;entryDx=0;entryDy=0;" parent="1" source="t7" target="t9" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="700" y="568"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e9" value="補填が必要" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#EA580C;strokeWidth=2;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.5;labelBackgroundColor=#FFFFFF;exitDx=0;exitDy=0;" parent="1" source="t9" target="t10" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="700" y="785"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

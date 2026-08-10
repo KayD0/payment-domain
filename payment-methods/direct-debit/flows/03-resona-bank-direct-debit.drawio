@@ -1,0 +1,127 @@
+<mxfile host="65bd71144e">
+    <diagram id="resona-bank-direct-debit" name="Page-1">
+        <mxGraphModel dx="1626" dy="399" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="lane0" value="口座名義人" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#DBEAFE;swimlaneFillColor=#F8FAFC;strokeColor=#64748B;fontColor=#1E3A8A;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="110" width="240" height="830" as="geometry"/>
+                </mxCell>
+                <mxCell id="t1" value="1. 口座振替契約を申込み" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;fontSize=11;" parent="lane0" vertex="1">
+                    <mxGeometry x="30" y="87.5" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane1" value="収納企業・請求事業者" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#DBEAFE;swimlaneFillColor=#EFF6FF;strokeColor=#64748B;fontColor=#1E3A8A;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="110" width="240" height="830" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane2" value="EB・データ伝送経路&#xa;（AnserDATAPORT等）" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#FFEDD5;swimlaneFillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#9A3412;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="580" y="110" width="240" height="830" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane3" value="りそな銀行" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#DCFCE7;swimlaneFillColor=#F8FAFC;strokeColor=#16A34A;fontColor=#166534;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="820" y="110" width="240" height="830" as="geometry"/>
+                </mxCell>
+                <mxCell id="lane4" value="収納・消込運用" style="swimlane;horizontal=1;startSize=58;fixedHeader=1;collapsible=0;container=0;html=1;fillColor=#FEE2E2;swimlaneFillColor=#EFF6FF;strokeColor=#DC2626;fontColor=#991B1B;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="110" width="240" height="830" as="geometry"/>
+                </mxCell>
+                <mxCell id="t11" value="10. 成功分を消込・入金照合" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#16A34A;strokeWidth=2;fontSize=11;" parent="lane4" vertex="1">
+                    <mxGeometry x="30" y="650" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="t12" value="11. 不能分を抽出し&lt;br&gt;再請求データまたは別手段へ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;strokeWidth=2;fontSize=11;" parent="lane4" vertex="1">
+                    <mxGeometry x="30" y="750" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="title" value="3. りそな銀行口座振替（EBデータ伝送）" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=24;fontStyle=1;fontColor=#111827;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="25" width="1320" height="45" as="geometry"/>
+                </mxCell>
+                <mxCell id="subtitle" value="収納企業が口座振替請求をデータ伝送し、りそな銀行の処理結果明細を取得して消込する流れ" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="70" width="1320" height="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="t2" value="2. 依頼書またはWeb受付結果を&lt;br&gt;顧客契約へ登録" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="195" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t3" value="3. 振替日・金額・口座情報を&lt;br&gt;請求データ化" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="330" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t4" value="4. 振替日の3営業日前19時までに&lt;br&gt;請求データを伝送" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="610" y="330" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t5" value="5. 必要な場合は伝送後の&lt;br&gt;意思確認を送信" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="610" y="450" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t6" value="6. 振替日に口座状態・残高を判定" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FEFCE8;strokeColor=#EAB308;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="440" width="180" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="t7" value="7a. 引落成功・収納資金を計上" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#16A34A;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="585" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="t8" value="7b. 引落不能・不能理由を記録" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="700" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="t9" value="8. 振替日の2営業日後以降に&lt;br&gt;処理結果明細を取得" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="610" y="640" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="t10" value="9. 結果を顧客・請求単位で反映" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="640" width="180" height="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="note" value="時限はりそなパソコンサービス／コンピュータ伝送サービス（AnserDATAPORT方式）の案内に基づく。りそなネットは提携金融機関を含む別サービスで、請求締切・結果取得・入金日が異なる。" style="shape=note;whiteSpace=wrap;html=1;fillColor=#FEFCE8;strokeColor=#EAB308;fontColor=#713F12;fontSize=12;align=left;spacing=8;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="960" width="1320" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend" value="&lt;b&gt;凡例&lt;/b&gt;　青：契約・請求　橙：EBデータ伝送・結果取得　緑：引落成功・消込　赤：引落不能・再請求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;align=left;spacingLeft=12;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="1035" width="1320" height="45" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563EB;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="t1" target="t2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563EB;strokeWidth=2;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="t2" target="t3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#EA580C;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="t3" target="t4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#EA580C;strokeWidth=2;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="t4" target="t5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563EB;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="t5" target="t6" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" value="成功" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#16A34A;strokeWidth=2;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;labelBackgroundColor=#FFFFFF;" parent="1" source="t6" target="t7" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" value="不能" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#FFFFFF;" parent="1" source="t6" target="t8" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1045" y="482"/>
+                            <mxPoint x="1045" y="730"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#EA580C;strokeWidth=2;endArrow=block;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" parent="1" source="t7" target="t9" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#DC2626;strokeWidth=2;dashed=1;endArrow=block;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" parent="1" source="t8" target="t9" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="820" y="730"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2563EB;strokeWidth=2;endArrow=block;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" parent="1" source="t9" target="t10" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e11" value="成功分" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#16A34A;strokeWidth=2;endArrow=block;exitX=0.75;exitY=1;entryX=0;entryY=0.5;labelBackgroundColor=#FFFFFF;exitDx=0;exitDy=0;" parent="1" source="t10" target="t11" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="505" y="790"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e12" value="不能分" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#DC2626;strokeWidth=2;dashed=1;endArrow=block;exitX=0.5;exitY=1;labelBackgroundColor=#FFFFFF;exitDx=0;exitDy=0;" parent="1" source="t10" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="460" y="890"/>
+                        </Array>
+                        <mxPoint x="1090" y="890" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -7,6 +7,8 @@
 | 図のテーマ | 図で分かること | 主な登場人物 |
 | --- | --- | --- |
 | [口座振替の全体フロー](./01-direct-debit-overview.drawio)・[PNG](./01-direct-debit-overview.png) | 口座振替の申込み、口座登録、請求、引き落とし、振替結果、入金消込、未収対応、加盟店精算までの流れ | 口座名義人・支払人、請求事業者・加盟店、決済代行業者・収納代行会社、支払金融機関 |
+| [口座振替の請求・結果取得・再請求](./02-direct-debit-request-result-rebilling.drawio) | 登録済み口座への請求データ送信、振替結果の取込み、入金消込、振替不能時の再請求判断 | 口座名義人・支払人、請求事業者、決済代行業者・収納代行会社、支払金融機関、入金・未収管理 |
+| [りそな銀行口座振替（EBデータ伝送）](./03-resona-bank-direct-debit.drawio) | EB経由の請求データ伝送、意思確認、振替処理、結果明細取得、消込・不能分処理 | 口座名義人、収納企業、EB・データ伝送経路、りそな銀行、収納・消込運用 |
 
 ## 図の前提
 
@@ -14,3 +16,9 @@
 - 青線は申込、請求、結果などのデータ、緑線は収納資金と加盟店精算、赤線は振替不能時の処理を表す
 - 口座登録方式、データ伝送経路、再振替の有無、結果返却日、入金日は契約や接続方式によって異なる
 - 請求受付と入金完了は別の状態として扱い、振替結果が返るまで成否を確定しない
+
+## りそな銀行固有図の参照先
+
+- [りそなパソコンサービス（AnserDATAPORT方式）・コンピュータ伝送サービス](https://www.resonabank.co.jp/hojin/service/eb/anserdataport/)
+- [りそなネット・りそなネット（ワイド）](https://www.resonabank.co.jp/hojin/service/eb/resona_net/index.html)
+- [Web口座振替受付サービス](https://www.resonabank.co.jp/hojin/service/eb/urikakekin/webkouza/)
